@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <!-- Musical note centered within the adaptive icon safe zone -->
+    <group android:scaleX="2.2" android:scaleY="2.2" android:pivotX="54" android:pivotY="54">
+        <path
+            android:fillColor="#FFFFFF"
+            android:pathData="M58,38 L58,60 C58,63.3 55.3,66 52,66 C48.7,66 46,63.3 46,60 C46,56.7 48.7,54 52,54 C53.1,54 54.1,54.3 55,54.8 L55,44 L66,42 L66,40 Z" />
+    </group>
+</vector>

@@ -1,0 +1,10 @@
+<resources>
+    <color name="brand">#6A4C93</color>
+    <color name="brand_dark">#4A346B</color>
+    <color name="play_green">#2E7D32</color>
+    <color name="fade_amber">#C77800</color>
+    <color name="stop_red">#B00020</color>
+    <color name="bg">#FAF7FC</color>
+    <color name="selected">#E8DEF8</color>
+    <color name="white">#FFFFFF</color>
+</resources>

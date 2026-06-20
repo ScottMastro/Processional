@@ -1,0 +1,118 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:background="@color/bg"
+    android:padding="16dp">
+
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Processional"
+        android:textSize="24sp"
+        android:textStyle="bold"
+        android:textColor="@color/brand_dark"
+        android:paddingBottom="4dp" />
+
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Tap a song to select it. Press Play to fade in, Fade Out to fade to silence."
+        android:textSize="13sp"
+        android:textColor="#666666"
+        android:paddingBottom="10dp" />
+
+    <Button
+        android:id="@+id/addButton"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="＋  Add songs" />
+
+    <ListView
+        android:id="@+id/songList"
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1"
+        android:layout_marginVertical="10dp"
+        android:divider="#EEEEEE"
+        android:dividerHeight="1dp"
+        android:background="@color/white" />
+
+    <TextView
+        android:id="@+id/nowPlaying"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="No song selected"
+        android:textSize="15sp"
+        android:textStyle="bold"
+        android:textColor="@color/brand_dark"
+        android:maxLines="2"
+        android:ellipsize="end"
+        android:paddingBottom="8dp" />
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:gravity="center_vertical">
+
+        <TextView
+            android:id="@+id/fadeLabel"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Fade length: 5s"
+            android:textSize="14sp"
+            android:textColor="#444444" />
+
+        <Space
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1" />
+
+        <CheckBox
+            android:id="@+id/fadeInCheck"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:checked="true"
+            android:text="Fade in on play" />
+    </LinearLayout>
+
+    <SeekBar
+        android:id="@+id/fadeSeek"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:max="14"
+        android:progress="4"
+        android:paddingBottom="8dp" />
+
+    <Button
+        android:id="@+id/playButton"
+        android:layout_width="match_parent"
+        android:layout_height="72dp"
+        android:text="▶  PLAY"
+        android:textSize="22sp"
+        android:textStyle="bold"
+        android:textColor="@color/white"
+        android:backgroundTint="@color/play_green"
+        android:layout_marginBottom="10dp" />
+
+    <Button
+        android:id="@+id/fadeButton"
+        android:layout_width="match_parent"
+        android:layout_height="72dp"
+        android:text="⏬  FADE OUT"
+        android:textSize="22sp"
+        android:textStyle="bold"
+        android:textColor="@color/white"
+        android:backgroundTint="@color/fade_amber"
+        android:layout_marginBottom="10dp" />
+
+    <Button
+        android:id="@+id/stopButton"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="■  Stop (instant)"
+        android:textColor="@color/white"
+        android:backgroundTint="@color/stop_red" />
+</LinearLayout>
